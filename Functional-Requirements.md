@@ -1,4 +1,3 @@
-# Functional Requirements
 Functional requirements specify the behaviors, features, and capabilities that the system must have to meet the needs of its users. This section outlines the specific functionalities that the Timely, web-based collaborative task management system should possess.
 
 ## 1. User Management
